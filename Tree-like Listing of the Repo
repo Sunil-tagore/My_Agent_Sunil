@@ -1,0 +1,21 @@
+.
+├── README.md
+├── pyproject.toml
+├── .gitignore
+├── src
+│   └── __init__.py
+├── agents
+│   ├── base.py
+│   └── runner.py
+├── prompts
+│   └── system.md
+├── tools
+│   └── shell.py
+├── configs
+│   └── default.yaml
+├── tests
+│   └── test_smoke.py
+├── docs
+├── runs
+├── data
+└── logs

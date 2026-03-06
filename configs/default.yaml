@@ -1,0 +1,5 @@
+# configs/default.yaml
+model_endpoint: "http://localhost:8000"
+settings:
+  max_retries: 3
+  timeout: 10
